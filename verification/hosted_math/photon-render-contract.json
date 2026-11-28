@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "expressions": [
+    {
+      "path": "learning/TICHY_BRIDGE.md",
+      "index": 6,
+      "source_sha256": "3874eb7ee834853a3269836913c629ddf37daaac3768869d6601743d78d7f331",
+      "expected_text": "r→,s→",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 6, checked independently at 1440 and 760 pixels.",
+      "relation_override": {
+        "→": 2
+      },
+      "reason": "Both actual GitHub views and the independent reference renderer encode the two vector accents as MathML mover elements with an arrow over each variable. The accessible relation tally counts both accent glyphs; they are not source relation operators."
+    },
+    {
+      "path": "science/OPTICAL_CONSTRUCTION.md",
+      "index": 8,
+      "source_sha256": "363401a9fe79ed19eead1cfb783ed0a461212add502f89ca96fa04076fe6d259",
+      "expected_text": "0<s≤1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 8, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    },
+    {
+      "path": "science/OPTICAL_CONSTRUCTION.md",
+      "index": 54,
+      "source_sha256": "363401a9fe79ed19eead1cfb783ed0a461212add502f89ca96fa04076fe6d259",
+      "expected_text": "0<s≤1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 54, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    },
+    {
+      "path": "science/OPTICAL_CONSTRUCTION.md",
+      "index": 56,
+      "source_sha256": "017d9d4afdfc8eea1a834bb606e01940340fd141f2a501cc47fabc63a5c0af41",
+      "expected_text": "0<s<1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 56, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    },
+    {
+      "path": "science/OPTICAL_CONSTRUCTION.md",
+      "index": 62,
+      "source_sha256": "363401a9fe79ed19eead1cfb783ed0a461212add502f89ca96fa04076fe6d259",
+      "expected_text": "0<s≤1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 62, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    },
+    {
+      "path": "science/PHYSICAL_INTERPRETATION.md",
+      "index": 50,
+      "source_sha256": "363401a9fe79ed19eead1cfb783ed0a461212add502f89ca96fa04076fe6d259",
+      "expected_text": "0<s≤1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 50, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    },
+    {
+      "path": "science/PHYSICAL_MECHANISM.md",
+      "index": 43,
+      "source_sha256": "363401a9fe79ed19eead1cfb783ed0a461212add502f89ca96fa04076fe6d259",
+      "expected_text": "0<s≤1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 43, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    },
+    {
+      "path": "science/PHYSICAL_MECHANISM.md",
+      "index": 53,
+      "source_sha256": "363401a9fe79ed19eead1cfb783ed0a461212add502f89ca96fa04076fe6d259",
+      "expected_text": "0<s≤1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 53, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    },
+    {
+      "path": "science/PROOF_DETAILS.md",
+      "index": 102,
+      "source_sha256": "eae2e850ae38f7325a156ba30045c65507ad2b55ae816ff0756ccd7d650742bc",
+      "expected_text": "0<c<1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 102, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    },
+    {
+      "path": "science/PROOF_DETAILS.md",
+      "index": 107,
+      "source_sha256": "363401a9fe79ed19eead1cfb783ed0a461212add502f89ca96fa04076fe6d259",
+      "expected_text": "0<s≤1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 107, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    },
+    {
+      "path": "science/PROOF_DETAILS.md",
+      "index": 119,
+      "source_sha256": "363401a9fe79ed19eead1cfb783ed0a461212add502f89ca96fa04076fe6d259",
+      "expected_text": "0<s≤1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 119, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    },
+    {
+      "path": "science/THEOREM.md",
+      "index": 90,
+      "source_sha256": "363401a9fe79ed19eead1cfb783ed0a461212add502f89ca96fa04076fe6d259",
+      "expected_text": "0<s≤1",
+      "evidence": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/actions/runs/46104968759/attempts/1 artifact 15247431389 at a7281630c78b1f717ad1725dd017337cb60adbf9, exact page and one-based expression index 90, checked independently at 1440 and 760 pixels.",
+      "allow_html_like_inequality": true,
+      "reason": "This backtick-wrapped inline formula is pinned by the scientific preservation record. Both actual GitHub views preserve all terms and inequalities, and the full MathML structure matches the TeX reference."
+    }
+  ]
+}

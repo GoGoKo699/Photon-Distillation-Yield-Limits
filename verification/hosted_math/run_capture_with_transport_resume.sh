@@ -10,7 +10,7 @@ for ((attempt=1; attempt<=max_attempts; attempt++)); do
   if [[ -n "$previous" ]]; then
     resume=(--resume-from "$previous")
   fi
-  if node "$collector" --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION" --output "$output" "${resume[@]}" --page README.md --page learning/MILESTONES.md --page learning/README.md --page learning/TICHY_BRIDGE.md --page references/ATTRIBUTION.md --page references/CONTRIBUTION_REVIEW.md --page references/README.md --page science/MODEL_AND_CLAIMS.md --page science/OPTICAL_CONSTRUCTION.md --page science/PHYSICAL_INTERPRETATION.md --page science/PHYSICAL_MECHANISM.md --page science/PROOF_DETAILS.md --page science/PROOF_MAP.md --page science/README.md --page science/THEOREM.md --page verification/README.md; then
+  if node "$collector" --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION" --output "$output" "${resume[@]}" --contract "$GITHUB_WORKSPACE/verification/hosted_math/photon-render-contract.json" --page README.md --page learning/MILESTONES.md --page learning/README.md --page learning/TICHY_BRIDGE.md --page references/ATTRIBUTION.md --page references/CONTRIBUTION_REVIEW.md --page references/README.md --page science/MODEL_AND_CLAIMS.md --page science/OPTICAL_CONSTRUCTION.md --page science/PHYSICAL_INTERPRETATION.md --page science/PHYSICAL_MECHANISM.md --page science/PROOF_DETAILS.md --page science/PROOF_MAP.md --page science/README.md --page science/THEOREM.md --page verification/README.md; then
     mv -- "$output" "$RUNNER_TEMP/hosted-math"
     exit 0
   else
