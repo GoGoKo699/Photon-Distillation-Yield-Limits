@@ -1,0 +1,18 @@
+{
+  "README.md": [
+    "Run the Fourier herald"
+  ],
+  "science/OPTICAL_CONSTRUCTION.md": [
+    "1. Unitary and detector rule",
+    "5. Sharp two-, three-, and four-photon bounds"
+  ],
+  "learning/TICHY_BRIDGE.md": [
+    "4. Work through two photons and one monitored vacuum tap"
+  ],
+  "learning/MILESTONES.md": [
+    "Phase I — Background and preliminaries"
+  ],
+  "science/PHYSICAL_INTERPRETATION.md": [
+    "4. Why equal ideal yield does not certify purification"
+  ]
+}
