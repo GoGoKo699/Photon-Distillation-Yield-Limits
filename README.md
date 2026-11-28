@@ -40,6 +40,12 @@ Optimizing both the interferometer and batch size for a requested first-order re
 
 The small rows have different purification targets. A [monitored vacuum tap](science/OPTICAL_CONSTRUCTION.md) attains the two- and four-input optima; its detected photons are part of the heralding record, not unobserved loss.
 
+## Run the Fourier herald
+
+1. **Load the inputs and set the network.** Send one photon into each of the `N` occupied inputs of the [Fourier multiport](science/OPTICAL_CONSTRUCTION.md#1-unitary-and-detector-rule). Keep output 0 as the designated survivor. For the tapped variant, mix output 0 with vacuum at a beam splitter, keeping the transmitted arm and monitoring the tap arm. Use a transmissivity of one half for the two-input optimum or the [specified transmissivity](science/OPTICAL_CONSTRUCTION.md#5-sharp-two--three--and-four-photon-bounds) for four inputs. The three-input optimum and the asymptotic construction use the untapped device.
+2. **Read the measured ports.** Use internal-insensitive number-resolving detectors on all other outputs. Count every detected photon, including those at the tap. Separately sum the output index of each photon detected at a nonzero Fourier port. A tap photon adds zero to this weighted sum.
+3. **Herald or reject.** Accept if the total count is `N − 1` and the weighted sum is divisible by `N`. On acceptance, return the one photon in the survivor, without measuring its internal mode. Count all `N` input photons even when the record is rejected.
+
 ## Read the science
 
 The [scientific entrypoint](science/README.md) connects the full account. Each topic has a direct route:
