@@ -1,6 +1,6 @@
 # Photon Distillation Yield Limits
 
-**How many imperfect photons must passive optics consume to herald one photon with a much smaller distinguishability error?** This project gives a sharp leading photon-cost law, a stable success ceiling and exact small-batch optima for an ideal, predetermined-survivor task.
+**How many imperfect photons must passive optics consume to herald one photon with a much smaller distinguishability error?** This project gives a sharp leading photon-cost law, a stable success ceiling, exact small-batch optima, and a finite-error crossover for the Fourier receiver.
 
 One attempt uses $`N`$ independent single photons with a common good internal mode, a lossless passive interferometer acting identically on internal modes, arbitrary additional vacuum inputs, and ideal internal-insensitive photon-number-resolving detectors. One output is retained in advance; an accepted record contains $`N-1`$ detected photons.
 
@@ -40,6 +40,17 @@ Optimizing both the interferometer and batch size for a requested first-order re
 
 The small rows have different purification targets. A [monitored vacuum tap](science/OPTICAL_CONSTRUCTION.md) attains the two- and four-input optima; its detected photons are part of the heralding record, not unobserved loss.
 
+## When a larger Fourier batch stops helping
+
+Let $`\epsilon`$ be the common input error probability, $`h_N`$ the herald probability, and $`e_N`$ the conditional error. For the untapped Fourier multiport at prime batch sizes, the [finite-error theorem](science/FINITE_ERROR_CROSSOVER.md) gives two operating regimes:
+
+| Error and batch size | Herald yield and output quality |
+|---|---|
+| $`N\epsilon\to\lambda`$ | $`h_N\to e^{-\lambda}/4`$ and $`N^2 e_N\to\lambda(2e^\lambda-1)`$ |
+| $`N\epsilon-\log N\to x`$ | $`Nh_N\to(1+e^{-x})/4`$ and $`e_N/\epsilon\to2/(1+e^{-x})`$ |
+
+The first crossing from purification to amplification occurs at $`N\epsilon=\log N+o(1)`$. Charging rejected attempts gives mean photon consumption $`N/h_N`$.
+
 ## Run the Fourier herald
 
 1. **Load the inputs and set the network.** Send one photon into each of the `N` occupied inputs of the [Fourier multiport](science/OPTICAL_CONSTRUCTION.md#1-unitary-and-detector-rule). Keep output 0 as the designated survivor. For the tapped variant, mix output 0 with vacuum at a beam splitter, keeping the transmitted arm and monitoring the tap arm. Use a transmissivity of one half for the two-input optimum or the [specified transmissivity](science/OPTICAL_CONSTRUCTION.md#5-sharp-two--three--and-four-photon-bounds) for four inputs. The three-input optimum and the asymptotic construction use the untapped device.
@@ -55,6 +66,7 @@ The [scientific entrypoint](science/README.md) connects the full account. Each t
 | What resources and order of limits define the claim? | [Model and claims](science/MODEL_AND_CLAIMS.md) |
 | Why can no competing network improve the leading cost? | [Theorem](science/THEOREM.md) and [uniform proof details](science/PROOF_DETAILS.md) |
 | Which apparatus attains the bounds? | [Fourier construction and exact small batches](science/OPTICAL_CONSTRUCTION.md) |
+| When does the Fourier receiver amplify input error? | [Finite-error crossover](science/FINITE_ERROR_CROSSOVER.md) |
 | Why does one quarter appear, and why is counting insufficient? | [Output-number mechanism](science/PHYSICAL_MECHANISM.md) |
 | What internal state and interference visibility are heralded? | [Physical interpretation](science/PHYSICAL_INTERPRETATION.md) |
 | Which ingredients are inherited? | [Result in context](references/CONTRIBUTION_REVIEW.md), [attribution](references/ATTRIBUTION.md) and [structured bibliography](references/SOURCES.json) |
@@ -80,11 +92,11 @@ python -m unittest discover -s tests -v
 python tools/verify.py --output-dir build/verification
 ```
 
-Use a new output directory. The [verification guide](verification/README.md) specifies the pinned environment, all 21 original scientific check groups, preservation checks and report-review rules. Finite calculations check optical identities and exact certificates; the general resource law rests on the uniform analytical proof.
+Use a new output directory. The [verification guide](verification/README.md) specifies the pinned environment, all 21 original scientific check groups, preservation checks and report-review rules. The [finite-error checks](verification/FINITE_ERROR.md) compare exact branch probabilities with direct optical propagation and show the two large-batch regimes.
 
 ## Scope
 
-This is an ideal first-order result with independent internal errors and a predetermined survivor. Its expansion is defined at each fixed apparatus; it is not a uniform finite-input-error or loss-tolerant throughput guarantee. The quarter is an asymptotic purification ceiling, not an upper bound on every small-batch success or every raw single-photon event. The source comparison records its specific versions, passages and access limits.
+The arbitrary-network ceiling and optimized cost take the zero-error derivative before the large-resource limit. The finite-error crossover concerns the specified untapped, lossless Fourier receiver with prime batch size and independent internal errors. Both models use a predetermined survivor and ideal counting.
 
 ## Purpose and contact
 

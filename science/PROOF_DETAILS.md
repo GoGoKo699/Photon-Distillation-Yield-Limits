@@ -301,11 +301,11 @@ p_0\le\min\left\{1,
 \frac{1/4+96\delta}{(1-\sqrt{c/\delta})^2}\right\}.
 ```
 
-For $`0<c<1`$, set $`\delta=c^{1/3}`$. Along every sequence with $`c\to0`$,
+For $`0\lt c\lt 1`$, set $`\delta=c^{1/3}`$. Along every sequence with $`c\to0`$,
 the right side tends to $`1/4`$. The estimate is uniform over the sequence of
 apparatuses; no fixed-row limit is substituted for their optimization.
 
-More generally, under $`\sum_i p_i\le s`$ with fixed $`0<s\le1`$, replace $`1/4`$
+More generally, under $`\sum_i p_i\le s`$ with fixed $`0\lt s\le1`$, replace $`1/4`$
 in (D8) by $`s/(1+s)^2`$. Indeed $`\lambda\le s`$ and
 $`\lambda/(1+\lambda)^2`$ is increasing on $`[0,1]`$. The construction below makes
 this constrained asymptotic ceiling sharp. The endpoint $`s=0`$ admits no
@@ -321,7 +321,7 @@ $`c=1/N`$ and ideal success
 P_N(s)=s\int_0^\infty e^{-x}x(1-sx/N)^{N-1}\,dx.
 ```
 
-For $`0<s\le1`$, the absolute value of this integrand is at most
+For $`0\lt s\le1`$, the absolute value of this integrand is at most
 $`sx e^{-x/2}`$, uniformly in $`N`$. It converges pointwise to
 $`sx e^{-(1+s)x}`$, so dominated convergence gives
 

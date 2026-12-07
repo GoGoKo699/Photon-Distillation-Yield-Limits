@@ -86,8 +86,19 @@ class FurnishingTests(unittest.TestCase):
         self.assertEqual(record['preservation']['archive_files'], 89)
         self.assertEqual(record['preservation']['scientific_groups'], 21)
         self.assertEqual(len(record['moved_documents']), 11)
+        repairs = record.get('hosted_notation_repairs', {})
+        self.assertLessEqual(set(repairs), {row['new_path'] for row in record['moved_documents']})
         for row in record['moved_documents']:
-            raw = (ROOT/row['new_path']).read_bytes()
+            text = (ROOT/row['new_path']).read_text()
+            for repair in repairs.get(row['new_path'], []):
+                # Undo only the renderer-safe spelling of the same relation.
+                baseline = repair['baseline']
+                published = repair['published']
+                self.assertIn('<', baseline)
+                self.assertEqual(published, baseline.replace('<', r'\lt '))
+                self.assertEqual(text.count(published), repair['count'])
+                text = text.replace(published, baseline)
+            raw = text.encode()
             self.assertEqual(hashlib.sha256(raw).hexdigest(), row['new_sha256'])
             payload = json.dumps(math_payload(raw.decode()), ensure_ascii=False).encode()
             self.assertEqual(hashlib.sha256(payload).hexdigest(), row['math_sha256'])

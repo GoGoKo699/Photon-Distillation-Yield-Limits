@@ -221,7 +221,7 @@ $`s/(1+s)^2<1/4`$. If some $`p_i\ge a>0`$, then $`\lambda\le1-a`$ for vanishing
 $`\delta`$, giving upper limit $`(1-a)/(2-a)^2<1/4`$. These contradictions prove (7).
 Exact balance is not necessary; many individually weak contributions are.
 
-For fixed $`0<s\le1`$ under the constraint $`\sum_i p_i\le s`$, the sharp
+For fixed $`0\lt s\le1`$ under the constraint $`\sum_i p_i\le s`$, the sharp
 asymptotic ceiling is $`s/(1+s)^2`$, attained by a Fourier output with a monitored
 tap of transmissivity $`s`$. The tap may register photons; its count contributes
 to the accepted total $`N-1`$. The [optical construction](OPTICAL_CONSTRUCTION.md)

@@ -1,6 +1,6 @@
 # Photon Distillation Yield Limits
 
-> Sharp first-order yield and photon-cost limits for passive photon-indistinguishability distillation, with arbitrary vacuum inputs and a predetermined surviving output.
+> Sharp first-order yield and photon-cost limits for passive photon-indistinguishability distillation, and a finite-error purification-to-amplification crossover for the untapped Fourier receiver.
 
 Repository: https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits
 
@@ -11,6 +11,7 @@ Repository: https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits
 - Minimum photons consumed for a requested first-order reduction: [batch-size and network cost proof](science/PROOF_DETAILS.md#6-attainment-and-the-infimum-over-batch-size).
 - Arbitrary survivor couplings, extra empty ports, and singular Gram matrices: [Gram reduction](science/PROOF_DETAILS.md#2-gram-reduction-without-inverses-or-factor-denominators).
 - Fourier phase labels, collisions, positive success and monitored vacuum tapping: [optical construction](science/OPTICAL_CONSTRUCTION.md).
+- Finite-error Poisson and crossover regimes at prime batch size: [Fourier crossover theorem](science/FINITE_ERROR_CROSSOVER.md) and [independent optical checks](verification/FINITE_ERROR.md).
 - Exact two-, three- and four-input optima: [small-batch bounds](science/OPTICAL_CONSTRUCTION.md#5-sharp-two--three--and-four-photon-bounds).
 - Necessary structure, thermal number statistics and input-origin erasure: [physical mechanism](science/PHYSICAL_MECHANISM.md).
 - Conditional internal state, two-copy HOM visibility, and the difference between raw yield and purification: [physical interpretation](science/PHYSICAL_INTERPRETATION.md).
@@ -31,7 +32,7 @@ From the repository root, install requirements.txt and run `python tools/verify.
 
 The coefficient c is a derivative at zero input error for a fixed apparatus. Only afterward does a sequence grow in N or requested reduction R. The central converse states that c tending to zero forces asymptotic ideal success at most one quarter; optimizing both N and the network gives leading ideal mean consumption 4R. The known Fourier attainment and coefficient optimum are credited, not reclaimed.
 
-Every extra input is vacuum; a monitored tap is not unobserved loss. The survivor is fixed in advance and all other ports are ideally number resolved without resolving internal modes. Thermal statistics describe the ideal unconditional spatial output, not heralded internal purity. Raw one-photon probability can exceed the purification ceiling. The finite small-batch targets differ, and exact finite-error, adaptive or lossy performance is not implied.
+Every extra input is vacuum; a monitored tap is not unobserved loss. The survivor is fixed in advance and all other ports are ideally number resolved without resolving internal modes. Thermal statistics describe the ideal unconditional spatial output, not heralded internal purity. Raw one-photon probability can exceed the purification ceiling. The small-batch targets differ. The finite-error law applies to untapped lossless Fourier multiports of prime size with independent input errors. Mean input cost includes all attempts and equals batch size divided by herald probability.
 
 ## Discovery phrases
 

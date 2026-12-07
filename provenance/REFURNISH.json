@@ -106,5 +106,52 @@
     "scientific_assertions_tolerances_reports": "unchanged"
   },
   "presentation_specification": "ACTIVE_EDITS.json reconstructs the same three archival-derived reading copies, with relocated links and existing GitHub math syntax. Compaction removes superseded replacement history, not source evidence; the previous specification remains in Git history.",
+  "hosted_notation_repairs": {
+    "science/OPTICAL_CONSTRUCTION.md": [
+      {
+        "baseline": "$`0<s\\le1`$",
+        "published": "$`0\\lt s\\le1`$",
+        "count": 3
+      },
+      {
+        "baseline": "$`0<s<1`$",
+        "published": "$`0\\lt s\\lt 1`$",
+        "count": 1
+      }
+    ],
+    "science/PHYSICAL_INTERPRETATION.md": [
+      {
+        "baseline": "$`0<s\\le1`$",
+        "published": "$`0\\lt s\\le1`$",
+        "count": 1
+      }
+    ],
+    "science/PHYSICAL_MECHANISM.md": [
+      {
+        "baseline": "$`0<s\\le1`$",
+        "published": "$`0\\lt s\\le1`$",
+        "count": 2
+      }
+    ],
+    "science/PROOF_DETAILS.md": [
+      {
+        "baseline": "$`0<s\\le1`$",
+        "published": "$`0\\lt s\\le1`$",
+        "count": 2
+      },
+      {
+        "baseline": "$`0<c<1`$",
+        "published": "$`0\\lt c\\lt 1`$",
+        "count": 1
+      }
+    ],
+    "science/THEOREM.md": [
+      {
+        "baseline": "$`0<s\\le1`$",
+        "published": "$`0\\lt s\\le1`$",
+        "count": 1
+      }
+    ]
+  },
   "verification_boundary": "Source and mathematical-payload checks do not constitute hosted visual inspection. Exact-head and merged-main CI receipts, including any report or access differences, belong in the pull request."
 }
