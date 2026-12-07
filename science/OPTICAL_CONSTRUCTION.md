@@ -22,7 +22,7 @@ Index the occupied inputs and Fourier outputs by $`0,\ldots,N-1`$. Define
 
 Add one vacuum input, indexed by $`N`$, and mix Fourier output zero with that
 vacuum through a beam splitter of intensity transmissivity $`s`$, where
-$`0<s\le1`$. A real phase convention for the beam splitter on outputs $`(0,N)`$ is
+$`0\lt s\le1`$. A real phase convention for the beam splitter on outputs $`(0,N)`$ is
 
 ```math
 B_s=\begin{pmatrix}\sqrt{s}&\sqrt{1-s}\\
@@ -140,7 +140,7 @@ so, after the output Fock normalization, the event probability is
 ```
 
 In the tapped apparatus the same record with tap count zero has $`s`$ times this
-probability. Thus $`P_N(s)>0`$ for every $`N\ge3`$ and $`0<s\le1`$.
+probability. Thus $`P_N(s)>0`$ for every $`N\ge3`$ and $`0\lt s\le1`$.
 
 For two inputs,
 
@@ -150,7 +150,7 @@ P_2(s)=s(1-s).
 
 An accepted event has no photon in Fourier output one and one photon at the
 tap. It arises when the two photons bunch into Fourier output zero and the tap
-splits them. Its success is positive for $`0<s<1`$. The untapped $`N=2`$, $`s=1`$
+splits them. Its success is positive for $`0\lt s\lt 1`$. The untapped $`N=2`$, $`s=1`$
 apparatus has zero success, so its conditional coefficient is undefined.
 At $`s=0`$ the designated output has no occupied-input coupling and no positive
 success is possible for any $`N`$.
@@ -161,7 +161,7 @@ restriction would remove the two-photon success and the four-photon yield gain.
 
 ## 4. Fixed-coupling asymptotic attainment
 
-For each fixed $`0<s\le1`$, the elementary bound $`|1-y|\le e^{y/2}`$ for $`y\ge0`$
+For each fixed $`0\lt s\le1`$, the elementary bound $`|1-y|\le e^{y/2}`$ for $`y\ge0`$
 implies
 
 ```math

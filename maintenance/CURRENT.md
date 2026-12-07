@@ -23,10 +23,7 @@ and predetermined survivor. The all-network converse is the main contribution;
 known Fourier attainment, thermal number statistics, and the exact small-batch
 companions have their separate roles.
 
-Reopen research for a named proof objection, a directly covering source, or an
-explicitly selected new claim. Finite-error operation, loss, adaptive survivor
-routing, correlated inputs, extra nonvacuum resources, and all finite-N optima are
-separate questions. A passing test is not independent review or a novelty certificate.
+The [finite-error crossover](../science/FINITE_ERROR_CROSSOVER.md) gives the Poisson and threshold limits for the untapped prime-size Fourier protocol. [Its verifier](../verification/FINITE_ERROR.md) is included in unittest discovery. The original 21 scientific groups and their comparison records still govern the derivative-first converse and small-batch results. The composite ideal-pattern rule, loss, adaptive survivor routing, correlated inputs, and extra nonvacuum resources pose separate questions.
 
 The selected learning source is Tichy, arXiv:1312.4266v2. Maintain the
 [tutorial bridge](../learning/TICHY_BRIDGE.md), [30-milestone map](../learning/MILESTONES.md), reader-focused README, and

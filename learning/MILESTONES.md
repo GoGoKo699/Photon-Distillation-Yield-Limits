@@ -15,7 +15,7 @@ project’s scientific account, not attributed to the tutorial.
 milestones.** The background assembles one complete heralded optical task from
 single-photon objects. The longer narrative follows a single resource question
 through amplitude constraints, attaining examples, a uniform arbitrary-network
-bound, and its global physical interpretation. Each phase progresses from local
+bound, the finite-error Fourier crossover, and its physical interpretation. Each phase progresses from local
 objects to a synthesis. Dependencies refer only to earlier milestones.
 
 ## Phase I — Background and preliminaries
@@ -166,11 +166,11 @@ objects to a synthesis. Dependencies refer only to earlier milestones.
 
 **Phase:** Narrative/innovation.  
 **Central question:** Why do the accepted Fourier records erase input origin?  
-**Understanding target:** Follow cyclic input permutations through arbitrary output occupations, including collisions. Explain the zero-character rule, why primality is unnecessary, and why ideal-dark accepted records do not change p₀ or c.  
+**Understanding target:** Follow cyclic input permutations through arbitrary output occupations, including collisions. Explain why the zero-character rule and the first-order coefficient hold for any batch size. Express the character test as an average over shifts and explain why a mixed good/bad mask has a full orbit at prime batch size. Identify where ideal-dark records can affect finite-error probabilities.\
 **Dependencies:** M06, M11, M13.  
 **Story role:** Supply the symmetry argument for a physically attaining family.  
 **Conceptual connection:** Connect the anchor’s Fourier suppression example to the project’s heralding condition for all bosonic occupations.  
-**Sources:** Tichy §3.7.1; [bridge §5](TICHY_BRIDGE.md#5-extend-fourier-selection-to-collisions); [construction §2](../science/OPTICAL_CONSTRUCTION.md#2-accepted-amplitudes-erase-the-erroneous-photons-input-label).
+**Sources:** Tichy §3.7.1; [bridge §5](TICHY_BRIDGE.md#5-extend-fourier-selection-to-collisions); [construction §2](../science/OPTICAL_CONSTRUCTION.md#2-accepted-amplitudes-erase-the-erroneous-photons-input-label); [Fourier projection](../science/FINITE_ERROR_CROSSOVER.md#fourier-projection-and-a-uniform-error-bound).
 
 ### M16 — A monitored tap and its exact success law
 
@@ -306,19 +306,19 @@ objects to a synthesis. Dependencies refer only to earlier milestones.
 
 **Phase:** Narrative/innovation.  
 **Central question:** Which conclusions are inherited, proved here, or only numerically checked?  
-**Understanding target:** Separate the coefficient optimum, Fourier attaining construction and central-limit tools from the stable arbitrary-row converse and finite certificates. Distinguish exact certificate checks from uniform proof, and targeted source comparison from exhaustive priority.  
+**Understanding target:** Separate the coefficient optimum, Fourier attaining construction and central-limit tools from the stable arbitrary-row converse and finite certificates. Distinguish exact certificate checks from uniform proof and compare the published numerical threshold trend with the prime-size asymptotic crossover.\
 **Dependencies:** M18, M23, M24, M26, M28.  
 **Story role:** Assess the completed result against the strongest relevant predecessors.  
 **Conceptual connection:** Connect each scientific claim to its authoritative proof, source role and reproducibility evidence.  
-**Sources:** [attribution](../references/ATTRIBUTION.md); [structured source record](../references/SOURCES.json); [proof map](../science/PROOF_MAP.md); [verification](../verification/README.md).
+**Sources:** [attribution](../references/ATTRIBUTION.md); [structured source record](../references/SOURCES.json); [proof map](../science/PROOF_MAP.md); [threshold comparison](../science/FINITE_ERROR_CROSSOVER.md#interpretation-and-comparison); [verification](../verification/README.md).
 
 ### M30 — The complete purification resource law
 
 **Phase:** Narrative/innovation.  
 **Central question:** What does the optimum settle, and which hypotheses carry that conclusion?  
-**Understanding target:** Explain the task from input preparation through accepted amplitudes, the uniform success converse, Fourier attainment and optimized photon consumption. Preserve the predetermined-survivor and derivative-first qualifications, and distinguish the finite companion, necessary number statistics and heralded internal quality.  
-**Dependencies:** M10, M13, M16, M18, M23, M24, M25, M26, M27, M28, M29.  
-**Story role:** Synthesize the narrative into one bounded scientific contribution.  
+**Understanding target:** Explain the task from input preparation through accepted amplitudes, the uniform success converse, Fourier attainment and optimized photon consumption. State the model for the derivative-first all-network law. For the prime Fourier receiver, derive how the all-good and bad-batch contributions trade places at the crossover and give the cost per successful herald including rejected attempts.\
+**Dependencies:** M10, M13, M15, M16, M18, M23, M24, M25, M26, M27, M28, M29.\
+**Story role:** Synthesize the narrative across the optimized first-order resource law and the finite-error batch choice.\
 **Conceptual connection:** Connect the local interference mechanism to the global optimal-resource statement and its precise domain.  
-**Sources:** [scientific route](../science/README.md); [model](../science/MODEL_AND_CLAIMS.md); [theorem](../science/THEOREM.md); [physical interpretation](../science/PHYSICAL_INTERPRETATION.md).
+**Sources:** [scientific route](../science/README.md); [model](../science/MODEL_AND_CLAIMS.md); [theorem](../science/THEOREM.md); [finite-error crossover](../science/FINITE_ERROR_CROSSOVER.md); [physical interpretation](../science/PHYSICAL_INTERPRETATION.md).
 

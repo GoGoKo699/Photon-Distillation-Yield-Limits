@@ -184,7 +184,7 @@ the same count and zero total Fourier character. At ideal input, every
 one-survivor event already satisfies the character condition, so the two rules
 have the same success probability and unconditional number marginal.
 
-For a uniform row $`p_i=s/N`$ with fixed $`0<s\le1`$ and positive ideal success,
+For a uniform row $`p_i=s/N`$ with fixed $`0\lt s\le1`$ and positive ideal success,
 the direct integrals in [PHYSICAL_MECHANISM.md](PHYSICAL_MECHANISM.md) give
 
 **(7)**

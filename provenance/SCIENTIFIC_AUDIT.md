@@ -28,7 +28,7 @@ source comparisons; they do not replace the immutable original record.
 
 The active fixed-coupling sentence previously wrote the constraint as
 $\sum_i p_i\le s\le1$ while also calling the ceiling attained. Its intended
-attainment domain is **fixed $0<s\le1$**, as already specified in the archived
+attainment domain is **fixed $0\lt s\le1$**, as already specified in the archived
 stable derivation. At $s=0$, the retained output receives no occupied-input
 amplitude: $p_0=0$, so the conditional coefficient is undefined. Zero is only the
 limiting ceiling as positive $s$ tends to zero. This endpoint precision does not
@@ -37,7 +37,7 @@ alter the stable quarter theorem or the optimized cost law.
 Similarly, the Fourier coefficient and count-only ratio are asserted only for
 positive ideal success. The untapped two-input Fourier circuit has zero success;
 its tapped circuit at $s=1/2$ is the stated finite optimum. For every $N\ge3$ and
-$0<s\le1$, the positive-success witness closes this issue.
+$0\lt s\le1$, the positive-success witness closes this issue.
 
 The monitored tap may detect photons. Restricting it to zero counts would define
 a different acceptance rule and lose the stated two- and four-input attainment.
