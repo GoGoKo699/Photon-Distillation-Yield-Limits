@@ -28,8 +28,8 @@
     "sha256": "758868f8a50c48eaf5e770de44eeacb30d6d7d30b3c289dfa4e1a9270d101999"
   },
   "learning/TICHY_BRIDGE.md": {
-    "bytes": 9987,
-    "sha256": "61fb8e6fab59bf4d2f47b7c302ab4afbc9dd884a8bbb32e4862ace44e10895f8"
+    "bytes": 9995,
+    "sha256": "4ce5e6c6f367711ee0189c4dca1b71e8a80f07cac6a14f7aab0f3a306d9d240e"
   },
   "llms.txt": {
     "bytes": 5036,
@@ -52,8 +52,8 @@
     "sha256": "b9181168bff62bdff13fd86def979baee3330db9127865bca4b4572459231780"
   },
   "provenance/REFURNISH.json": {
-    "bytes": 6780,
-    "sha256": "b7f3e05febeefded4a9969952d5d947275c24782c391e9165beb54ca5150c975"
+    "bytes": 6951,
+    "sha256": "faaa93401105e79079d60b0e37711abc6b4409afdd0c6ea96f29342f291662f6"
   },
   "provenance/SCIENTIFIC_AUDIT.md": {
     "bytes": 6247,
@@ -120,8 +120,8 @@
     "sha256": "4ebf341ec40bfa809a2858a985a7fef6240f9ec0236e33b0383d04c5988a8b2d"
   },
   "tests/test_furnishing.py": {
-    "bytes": 6924,
-    "sha256": "6a46de645635ae86b67a9747dbe9e528b7b020d5e97dfd0cbfb928869f3c6d67"
+    "bytes": 7066,
+    "sha256": "548163a8e018c9c5fb55697c5a5e1e6ecad5f59afe7b276fe3d30a9378118c73"
   },
   "tests/test_integrity.py": {
     "bytes": 8483,

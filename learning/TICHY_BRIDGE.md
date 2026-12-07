@@ -37,7 +37,7 @@ Section 5 below supplies the extension to arbitrary bosonic occupations.
 |---|---|
 | $`N`$ particles, $`n`$ modes | $`N`$ occupied inputs; additional modes may be vacuum |
 | $`U^{\mathrm{Tichy}}_{jr}`$: input first | $`U_{rj}=U^{\mathrm{Tichy}}_{jr}`$: output first |
-| Occupations $`\vec r,\vec s`$ | Input occupations and detector record $`\mathbf n`$ |
+| Occupations $`\mathbf{r},\mathbf{s}`$ | Input occupations and detector record $`\mathbf n`$ |
 | Internal wave-packet labels | Good mode $`g`$ and orthogonal bad states |
 | Overlap coefficients $`c_{jk}`$ | Distinct from our error derivative $`c`$ |
 

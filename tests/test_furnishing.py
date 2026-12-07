@@ -94,8 +94,10 @@ class FurnishingTests(unittest.TestCase):
                 # Undo only the renderer-safe spelling of the same relation.
                 baseline = repair['baseline']
                 published = repair['published']
-                self.assertIn('<', baseline)
-                self.assertEqual(published, baseline.replace('<', r'\lt '))
+                safe_relation = baseline.replace('<', r'\lt ')
+                safe_math = re.sub(r'\\vec ([A-Za-z])', r'\\mathbf{\1}', safe_relation)
+                self.assertNotEqual(baseline, safe_math)
+                self.assertEqual(published, safe_math)
                 self.assertEqual(text.count(published), repair['count'])
                 text = text.replace(published, baseline)
             raw = text.encode()

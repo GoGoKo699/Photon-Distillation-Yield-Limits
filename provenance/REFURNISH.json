@@ -151,6 +151,13 @@
         "published": "$`0\\lt s\\le1`$",
         "count": 1
       }
+    ],
+    "learning/TICHY_BRIDGE.md": [
+      {
+        "baseline": "$`\\vec r,\\vec s`$",
+        "published": "$`\\mathbf{r},\\mathbf{s}`$",
+        "count": 1
+      }
     ]
   },
   "verification_boundary": "Source and mathematical-payload checks do not constitute hosted visual inspection. Exact-head and merged-main CI receipts, including any report or access differences, belong in the pull request."
